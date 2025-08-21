@@ -1,0 +1,365 @@
+/* Custom styles for Pet Essentials Store */
+
+/* Global Styles - Full Width Fix */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Container Full Width Override */
+.container-fluid {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: 0;
+}
+
+/* Ensure full width for all sections */
+.w-100 {
+  width: 100% !important;
+}
+
+/* Remove any margin/padding that might constrain width */
+.full-width-section {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+}
+
+/* Services page specific full width */
+.services-page {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Override Bootstrap container constraints */
+.container-fluid {
+  padding-left: 15px !important;
+  padding-right: 15px !important;
+}
+
+/* Ensure rows use full width */
+.row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Full viewport width utility */
+.w-100vw {
+  width: 100vw !important;
+  margin-left: calc(-50vw + 50%) !important;
+  margin-right: calc(-50vw + 50%) !important;
+}
+
+/* Footer text color override */
+footer .text-muted {
+  color: #ffffff !important;
+}
+
+footer .text-muted:hover {
+  color: var(--primary-green) !important;
+}
+
+/* Services page alignment fixes */
+.services-page {
+  overflow-x: hidden;
+  position: relative;
+}
+
+.services-page .container {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.services-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Wishlist page alignment */
+.wishlist-page {
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Full width section improvements */
+.full-width-section {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  transform: translateX(-50%);
+}
+
+/* Navbar full width fix */
+.navbar {
+  width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.navbar .container-fluid {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 15px !important;
+  padding-right: 15px !important;
+}
+
+/* Products page full width */
+.products-page {
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Cart page full width */
+.cart-page {
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Ensure proper alignment for full-width sections */
+.w-100vw {
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+}
+
+/* Full viewport width pages */
+.full-width-page {
+  width: 100vw !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden !important;
+}
+
+.full-width-page .container-fluid {
+  padding-left: 15px !important;
+  padding-right: 15px !important;
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* Prevent horizontal scrolling */
+body {
+  overflow-x: hidden;
+}
+
+/* Ensure all page containers use full width */
+.page-container {
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Green Color Scheme Variables */
+:root {
+  --primary-green: #28a745;
+  --primary-green-dark: #1e7e34;
+  --primary-green-light: #34ce57;
+  --secondary-green: #20c997;
+  --secondary-green-dark: #1a9b7a;
+  --accent-green: #6f9654;
+  --light-green: #d4edda;
+  --success-green: #155724;
+}
+
+/* Product Card Hover Effects */
+.product-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(40, 167, 69, 0.25) !important;
+}
+
+/* Pet Type Card Hover Effects */
+.pet-type-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.pet-type-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.2) !important;
+  text-decoration: none;
+}
+
+/* Service Card Hover Effects */
+.service-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(40, 167, 69, 0.25) !important;
+}
+
+/* Hero Section Minimum Height */
+.min-vh-50 {
+  min-height: 50vh;
+}
+
+/* Sticky Navigation */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+/* Custom Button Styles - Green Theme */
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    var(--primary-green) 0%,
+    var(--primary-green-dark) 100%
+  );
+  border: none;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(
+    135deg,
+    var(--primary-green-dark) 0%,
+    var(--success-green) 100%
+  );
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4);
+  color: white;
+}
+
+/* Green Theme for Other Bootstrap Components */
+.bg-primary {
+  background-color: var(--primary-green) !important;
+}
+
+.text-primary {
+  color: var(--primary-green) !important;
+}
+
+.btn-success {
+  background: linear-gradient(
+    135deg,
+    var(--secondary-green) 0%,
+    var(--secondary-green-dark) 100%
+  );
+  border: none;
+}
+
+.btn-success:hover {
+  background: linear-gradient(
+    135deg,
+    var(--secondary-green-dark) 0%,
+    var(--accent-green) 100%
+  );
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(32, 201, 151, 0.4);
+}
+
+.badge-primary {
+  background-color: var(--primary-green) !important;
+}
+
+.border-primary {
+  border-color: var(--primary-green) !important;
+}
+
+/* Custom Badge Styles */
+.badge {
+  font-weight: 500;
+}
+
+/* Loading Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #007bff;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0056b3;
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+
+  .product-card:hover {
+    transform: none;
+  }
+
+  .pet-type-card:hover {
+    transform: none;
+  }
+
+  .service-card:hover {
+    transform: none;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .navbar,
+  .btn,
+  footer {
+    display: none !important;
+  }
+}
