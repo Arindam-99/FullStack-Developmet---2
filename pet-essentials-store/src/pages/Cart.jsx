@@ -25,7 +25,7 @@ const Cart = () => {
   };
 
   const subtotal = getCartTotal();
-  const shipping = subtotal > 2000 ? 0 : 399;
+  const shipping = subtotal > 2000 ? 0 : 150;
   const tax = subtotal * 0.18; // 18% GST
   const total = subtotal + shipping + tax;
 

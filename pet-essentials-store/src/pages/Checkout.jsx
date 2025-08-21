@@ -26,7 +26,7 @@ const Checkout = () => {
     city: "",
     state: "",
     zipCode: "",
-    country: "United States",
+    country: "India",
 
     // Payment Information
     cardNumber: "",
@@ -221,7 +221,7 @@ const Checkout = () => {
                     />
                   </Col>
                   <Col md={4} className="mb-3">
-                    <Form.Label>ZIP Code *</Form.Label>
+                    <Form.Label>PIN Code *</Form.Label>
                     <Form.Control
                       type="text"
                       name="zipCode"
