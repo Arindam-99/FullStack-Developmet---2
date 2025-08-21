@@ -39,8 +39,8 @@ const Checkout = () => {
   });
 
   const subtotal = getCartTotal();
-  const shipping = subtotal > 50 ? 0 : 9.99;
-  const tax = subtotal * 0.08;
+  const shipping = subtotal > 2000 ? 0 : 150;
+  const tax = subtotal * 0.18;
   const total = subtotal + shipping + tax;
 
   const handleInputChange = (e) => {
@@ -345,12 +345,16 @@ const Checkout = () => {
                           <div className="flex-grow-1">
                             <h6 className="mb-1 small">{item.name}</h6>
                             <small className="text-muted">
-                              Qty: {item.quantity} × ${item.price.toFixed(2)}
+                              Qty: {item.quantity} × ₹
+                              {item.price.toLocaleString("en-IN")}
                             </small>
                           </div>
                           <div className="text-end">
                             <span className="fw-bold">
-                              ${(item.price * item.quantity).toFixed(2)}
+                              ₹
+                              {(item.price * item.quantity).toLocaleString(
+                                "en-IN"
+                              )}
                             </span>
                           </div>
                         </div>
@@ -365,25 +369,29 @@ const Checkout = () => {
                 <div className="mb-3">
                   <div className="d-flex justify-content-between mb-2">
                     <span>Subtotal:</span>
-                    <span className="fw-bold">${subtotal.toFixed(2)}</span>
+                    <span className="fw-bold">
+                      ₹{subtotal.toLocaleString("en-IN")}
+                    </span>
                   </div>
                   <div className="d-flex justify-content-between mb-2">
                     <span>Shipping:</span>
                     <span
                       className={shipping === 0 ? "text-success fw-bold" : ""}
                     >
-                      {shipping === 0 ? "FREE" : `$${shipping.toFixed(2)}`}
+                      {shipping === 0
+                        ? "FREE"
+                        : `₹${shipping.toLocaleString("en-IN")}`}
                     </span>
                   </div>
                   <div className="d-flex justify-content-between mb-2">
-                    <span>Tax:</span>
-                    <span>${tax.toFixed(2)}</span>
+                    <span>GST (18%):</span>
+                    <span>₹{tax.toLocaleString("en-IN")}</span>
                   </div>
                   <hr />
                   <div className="d-flex justify-content-between mb-4">
                     <span className="fw-bold fs-5">Total:</span>
                     <span className="fw-bold fs-5 text-primary">
-                      ${total.toFixed(2)}
+                      ₹{total.toLocaleString("en-IN")}
                     </span>
                   </div>
                 </div>

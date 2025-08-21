@@ -273,7 +273,7 @@ const ProductDetails = () => {
                 <div className="small mt-2">
                   <strong>Free Shipping</strong>
                   <br />
-                  <span className="text-muted">On orders over $50</span>
+                  <span className="text-muted">On orders over ₹2000</span>
                 </div>
               </div>
               <div className="col-4">
@@ -354,14 +354,14 @@ const ProductDetails = () => {
                   <h5 className="fw-bold mb-3">Shipping Information</h5>
                   <ul>
                     <li>
-                      <strong>Free Shipping:</strong> On orders over $50
+                      <strong>Free Shipping:</strong> On orders over ₹2000
                     </li>
                     <li>
-                      <strong>Standard Shipping:</strong> $9.99 (3-5 business
+                      <strong>Standard Shipping:</strong> ₹150 (3-5 business
                       days)
                     </li>
                     <li>
-                      <strong>Express Shipping:</strong> $19.99 (1-2 business
+                      <strong>Express Shipping:</strong> ₹300 (1-2 business
                       days)
                     </li>
                   </ul>

@@ -31,21 +31,23 @@ const Orders = () => {
           name: "Premium Dog Food - Chicken & Rice",
           price: 18.99,
           quantity: 2,
-          image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400&h=400&fit=crop"
+          image:
+            "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400&h=400&fit=crop",
         },
         {
           id: 2,
           name: "Interactive Dog Toy Ball",
           price: 7.99,
           quantity: 1,
-          image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=400&h=400&fit=crop"
-        }
+          image:
+            "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=400&h=400&fit=crop",
+        },
       ],
       shipping: {
         address: "123 Main St, Anytown, ST 12345",
         method: "Standard Shipping",
-        trackingNumber: "TRK123456789"
-      }
+        trackingNumber: "TRK123456789",
+      },
     },
     {
       id: "ORD-2024-002",
@@ -58,21 +60,23 @@ const Orders = () => {
           name: "Premium Cat Food - Salmon & Tuna",
           price: 11.99,
           quantity: 3,
-          image: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400&h=400&fit=crop"
+          image:
+            "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400&h=400&fit=crop",
         },
         {
           id: 5,
           name: "Cat Scratching Post Tower",
           price: 35.99,
           quantity: 1,
-          image: "https://images.unsplash.com/photo-1574144611937-0df059b5ef3e?w=400&h=400&fit=crop"
-        }
+          image:
+            "https://images.unsplash.com/photo-1574144611937-0df059b5ef3e?w=400&h=400&fit=crop",
+        },
       ],
       shipping: {
         address: "123 Main St, Anytown, ST 12345",
         method: "Express Shipping",
-        trackingNumber: "TRK987654321"
-      }
+        trackingNumber: "TRK987654321",
+      },
     },
     {
       id: "ORD-2024-003",
@@ -85,34 +89,40 @@ const Orders = () => {
           name: "Large Bird Cage",
           price: 59.99,
           quantity: 1,
-          image: "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=400&h=400&fit=crop"
+          image:
+            "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=400&h=400&fit=crop",
         },
         {
           id: 10,
           name: "Aquarium Filter System",
           price: 31.99,
           quantity: 1,
-          image: "https://images.unsplash.com/photo-1579967327980-2a4117da0e4a?w=400&h=400&fit=crop"
-        }
+          image:
+            "https://images.unsplash.com/photo-1579967327980-2a4117da0e4a?w=400&h=400&fit=crop",
+        },
       ],
       shipping: {
         address: "123 Main St, Anytown, ST 12345",
         method: "Standard Shipping",
-        trackingNumber: null
-      }
-    }
+        trackingNumber: null,
+      },
+    },
   ]);
 
   const getStatusBadge = (status) => {
     const statusConfig = {
       processing: { variant: "warning", text: "Processing", icon: "bi-clock" },
       shipped: { variant: "info", text: "Shipped", icon: "bi-truck" },
-      delivered: { variant: "success", text: "Delivered", icon: "bi-check-circle" },
-      cancelled: { variant: "danger", text: "Cancelled", icon: "bi-x-circle" }
+      delivered: {
+        variant: "success",
+        text: "Delivered",
+        icon: "bi-check-circle",
+      },
+      cancelled: { variant: "danger", text: "Cancelled", icon: "bi-x-circle" },
     };
 
     const config = statusConfig[status] || statusConfig.processing;
-    
+
     return (
       <Badge bg={config.variant} className="d-flex align-items-center gap-1">
         <i className={config.icon}></i>
@@ -145,12 +155,19 @@ const Orders = () => {
       <Container className="py-5">
         <Row className="justify-content-center">
           <Col lg={6} className="text-center">
-            <i className="bi bi-person-x text-muted" style={{ fontSize: "4rem" }}></i>
+            <i
+              className="bi bi-person-x text-muted"
+              style={{ fontSize: "4rem" }}
+            ></i>
             <h3 className="mt-4 mb-3">Please Sign In</h3>
             <p className="text-muted mb-4">
               You need to be signed in to view your order history.
             </p>
-            <Button onClick={() => navigate("/login")} variant="primary" size="lg">
+            <Button
+              onClick={() => navigate("/login")}
+              variant="primary"
+              size="lg"
+            >
               Sign In
             </Button>
           </Col>
@@ -165,7 +182,10 @@ const Orders = () => {
         <Col>
           <div className="d-flex justify-content-between align-items-center mb-4">
             <h2 className="fw-bold">My Orders</h2>
-            <Button onClick={() => navigate("/products")} variant="outline-primary">
+            <Button
+              onClick={() => navigate("/products")}
+              variant="outline-primary"
+            >
               <i className="bi bi-plus-circle me-2"></i>
               Shop More
             </Button>
@@ -176,12 +196,20 @@ const Orders = () => {
       {orders.length === 0 ? (
         <Row className="justify-content-center">
           <Col lg={6} className="text-center">
-            <i className="bi bi-bag-x text-muted" style={{ fontSize: "4rem" }}></i>
+            <i
+              className="bi bi-bag-x text-muted"
+              style={{ fontSize: "4rem" }}
+            ></i>
             <h4 className="mt-4 mb-3">No Orders Yet</h4>
             <p className="text-muted mb-4">
-              You haven't placed any orders yet. Start shopping to see your orders here!
+              You haven't placed any orders yet. Start shopping to see your
+              orders here!
             </p>
-            <Button onClick={() => navigate("/products")} variant="primary" size="lg">
+            <Button
+              onClick={() => navigate("/products")}
+              variant="primary"
+              size="lg"
+            >
               Start Shopping
             </Button>
           </Col>
@@ -201,12 +229,10 @@ const Orders = () => {
                         </div>
                       </div>
                     </Col>
-                    <Col md={2}>
-                      {getStatusBadge(order.status)}
-                    </Col>
+                    <Col md={2}>{getStatusBadge(order.status)}</Col>
                     <Col md={2}>
                       <div className="text-end">
-                        <strong>${order.total.toFixed(2)}</strong>
+                        <strong>₹{order.total.toLocaleString("en-IN")}</strong>
                       </div>
                     </Col>
                     <Col md={5}>
@@ -223,7 +249,9 @@ const Orders = () => {
                           <Button
                             size="sm"
                             variant="outline-info"
-                            onClick={() => handleTrackOrder(order.shipping.trackingNumber)}
+                            onClick={() =>
+                              handleTrackOrder(order.shipping.trackingNumber)
+                            }
                           >
                             <i className="bi bi-truck me-1"></i>
                             Track
@@ -253,13 +281,14 @@ const Orders = () => {
                             style={{
                               width: "50px",
                               height: "50px",
-                              objectFit: "cover"
+                              objectFit: "cover",
                             }}
                           />
                           <div>
                             <div className="fw-bold small">{item.name}</div>
                             <div className="text-muted small">
-                              Qty: {item.quantity} × ${item.price.toFixed(2)}
+                              Qty: {item.quantity} × ₹
+                              {item.price.toLocaleString("en-IN")}
                             </div>
                           </div>
                         </div>
@@ -281,11 +310,13 @@ const Orders = () => {
       )}
 
       {/* Order Details Modal */}
-      <Modal show={showOrderModal} onHide={() => setShowOrderModal(false)} size="lg">
+      <Modal
+        show={showOrderModal}
+        onHide={() => setShowOrderModal(false)}
+        size="lg"
+      >
         <Modal.Header closeButton>
-          <Modal.Title>
-            Order Details - {selectedOrder?.id}
-          </Modal.Title>
+          <Modal.Title>Order Details - {selectedOrder?.id}</Modal.Title>
         </Modal.Header>
         <Modal.Body>
           {selectedOrder && (
@@ -293,16 +324,32 @@ const Orders = () => {
               <Row className="mb-4">
                 <Col md={6}>
                   <h6>Order Information</h6>
-                  <p className="mb-1"><strong>Order Date:</strong> {new Date(selectedOrder.date).toLocaleDateString()}</p>
-                  <p className="mb-1"><strong>Status:</strong> {getStatusBadge(selectedOrder.status)}</p>
-                  <p className="mb-1"><strong>Total:</strong> ${selectedOrder.total.toFixed(2)}</p>
+                  <p className="mb-1">
+                    <strong>Order Date:</strong>{" "}
+                    {new Date(selectedOrder.date).toLocaleDateString()}
+                  </p>
+                  <p className="mb-1">
+                    <strong>Status:</strong>{" "}
+                    {getStatusBadge(selectedOrder.status)}
+                  </p>
+                  <p className="mb-1">
+                    <strong>Total:</strong> ₹
+                    {selectedOrder.total.toLocaleString("en-IN")}
+                  </p>
                 </Col>
                 <Col md={6}>
                   <h6>Shipping Information</h6>
-                  <p className="mb-1"><strong>Address:</strong> {selectedOrder.shipping.address}</p>
-                  <p className="mb-1"><strong>Method:</strong> {selectedOrder.shipping.method}</p>
+                  <p className="mb-1">
+                    <strong>Address:</strong> {selectedOrder.shipping.address}
+                  </p>
+                  <p className="mb-1">
+                    <strong>Method:</strong> {selectedOrder.shipping.method}
+                  </p>
                   {selectedOrder.shipping.trackingNumber && (
-                    <p className="mb-1"><strong>Tracking:</strong> {selectedOrder.shipping.trackingNumber}</p>
+                    <p className="mb-1">
+                      <strong>Tracking:</strong>{" "}
+                      {selectedOrder.shipping.trackingNumber}
+                    </p>
                   )}
                 </Col>
               </Row>
@@ -320,20 +367,25 @@ const Orders = () => {
                           style={{
                             width: "60px",
                             height: "60px",
-                            objectFit: "cover"
+                            objectFit: "cover",
                           }}
                         />
                       </Col>
                       <Col md={6}>
                         <h6 className="mb-1">{item.name}</h6>
-                        <small className="text-muted">Quantity: {item.quantity}</small>
+                        <small className="text-muted">
+                          Quantity: {item.quantity}
+                        </small>
                       </Col>
                       <Col md={2}>
-                        <div className="text-end">${item.price.toFixed(2)}</div>
+                        <div className="text-end">
+                          ₹{item.price.toLocaleString("en-IN")}
+                        </div>
                       </Col>
                       <Col md={2}>
                         <div className="text-end fw-bold">
-                          ${(item.price * item.quantity).toFixed(2)}
+                          ₹
+                          {(item.price * item.quantity).toLocaleString("en-IN")}
                         </div>
                       </Col>
                     </Row>
@@ -350,7 +402,9 @@ const Orders = () => {
           {selectedOrder?.shipping.trackingNumber && (
             <Button
               variant="info"
-              onClick={() => handleTrackOrder(selectedOrder.shipping.trackingNumber)}
+              onClick={() =>
+                handleTrackOrder(selectedOrder.shipping.trackingNumber)
+              }
             >
               <i className="bi bi-truck me-2"></i>
               Track Order
